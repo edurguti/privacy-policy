@@ -37,3 +37,6 @@ If you have questions about this Privacy Policy, contact us at:
 **EEVOLVE CODE LLC**
 Email: sales@eevolvecode.com
 Phone: 312-434-1201
+
+## Mobile Privacy Notice
+Your mobile information will not be sold or shared with third parties for promotional or marketing purposes.
